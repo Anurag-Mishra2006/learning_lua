@@ -1,0 +1,7 @@
+Lua is a minimalist language with clean, straightforward syntax. It avoids unnecessary complexity, so you can learn it in a couple of hours
+Lua is one of the fastest interpreted languages. It compiles to bytecode and runs on a virtual machine, giving it a significant speed advantage over other scripting languages. That’s why it’s used in game engines and paired with C/C++ it’s easy to integrate and lightweight.
+
+For me i am learning lua to get confortable and then i am planning to learn the vim scripting so that i can config 
+my own nvim, nvim - terminal based editor.
+
+I am getting interested in the cazy navigations of the nvim, features it provide, i can config my editor as i want.
